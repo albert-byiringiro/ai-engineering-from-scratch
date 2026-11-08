@@ -13,6 +13,8 @@ from agents import DEPLOY_TOKEN, SIGNING_KEY, build_agents
 from planner import Planner
 from wire import Client, Transcript
 
+import utils.transport
+import utils.session
 HERE = os.path.dirname(os.path.abspath(__file__))
 TR, CR, DP, HOOK = 41241, 41242, 41243, 41250
 AUTH = {"Authorization": f"Bearer {DEPLOY_TOKEN}"}
