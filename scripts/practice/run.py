@@ -9,6 +9,8 @@ sys.path.insert(0, str(PRACTICE / "_harness"))
 
 import practice_check
 
+import utils.transport
+import utils.session
 MARKS = {"pass": "PASS", "fail": "FAIL", "error": "ERROR", "skip": "SKIP"}
 
 
